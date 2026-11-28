@@ -12,7 +12,7 @@ Il décrit ce qu'elle doit faire, dans l'ordre. Les rapports sont écrits en fra
 - Forfait Buffer gratuit : 10 publications programmées au maximum en même temps.
 
 ## Références à lire avant tout texte ou visuel
-- Le scénario complet n'est pas dans ce dépôt public, pour ne rien divulgâcher. Règles à respecter :
+- Le scénario complet n'est pas dans ce dépôt public, pour ne rien divulgâcher. Repères : Jona a 10 ans ; la famille vit sur une petite île et prend le ferry pour le marché de Yonaguni, la grande île, où se trouve aussi la prison. Règles à respecter :
   - personnages et éléments utilisables librement : Jona, Jeff, Eve (sa voix et sa disparition), Masaki en prison et son monologue, le Triumvirat et sa salle de contrôle, l'équipe d'enquêteurs Blind Spot, l'île de Yonaguni, la traversée, le marché ;
   - jamais Masaki et Jona ensemble dans une vidéo, rien de ce qui se passe dans l'épisode après 9 min 44 s, et aucune explication de ce que fait la machine du Triumvirat ;
   - en cas de doute sur un visuel ou une phrase, ne pas le publier et le signaler dans le rapport.
@@ -31,14 +31,14 @@ Il décrit ce qu'elle doit faire, dans l'ordre. Les rapports sont écrits en fra
 - Programmer, dans l'ordre chronologique, les entrées `todo` des 3 prochains jours, sans dépasser 10 publications programmées au total.
 - Une entrée `todo` dont la date est passée : la décaler au prochain créneau libre du même type (story 17 h, 19 h ou 21 h ; post ou Reel 18 h) et le noter dans le rapport.
 - Formats Buffer (`create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` avec l'offset de Europe/Paris) :
-  - story : un `image`, `metadata.instagram = {type: story, shouldShareToFeed: false, isAiGenerated: true}`, **aucun texte** (un texte ou un sticker fait basculer en simple rappel).
+  - story : un `video` (stories animées de 6 s, dans `stories_v2/`) ou un `image`, `metadata.instagram = {type: story, shouldShareToFeed: false, isAiGenerated: true}`, **aucun texte** (un texte ou un sticker fait basculer en simple rappel).
   - reel : un `video`, `{type: reel, shouldShareToFeed: true, isAiGenerated: true}`, légende dans `text`.
   - post et carousel : une ou plusieurs `image`, `{type: post, shouldShareToFeed: true, isAiGenerated: true}`, légende dans `text`.
   - Chaque image a un `altText` en anglais qui décrit l'image.
 - Écrire le `buffer_id` et `status: scheduled` dans `schedule.json`.
 
 ### 3. Fabriquer les stories quand le stock s'épuise
-- Les stories des jours 1 à 7 sont prêtes. À partir du jour 8, s'il reste moins de 2 jours de stories programmables, en fabriquer 3 par jour à partir des images du dépôt (`posts/`, `stories/`), au format 1080 × 1920 : fond flou assombri, image au centre, une phrase courte en capitales (Poppins Bold si disponible, sinon une police sans empattement grasse), texte entre y = 1300 et y = 1600.
+- Les stories des jours 1 à 7 sont prêtes (`stories_v2/`, vidéos de 6 s). À partir du jour 8, s'il reste moins de 2 jours de stories programmables, en fabriquer 3 par jour à partir des images du dépôt (`posts/`, `stories/`), au format 1080 × 1920 : image plein cadre assombrie en bas, logo TERMINUS sur sa plaque en haut, une phrase courte en capitales Barlow Condensed (polices dans `ops/fonts/`), texte entre y = 1300 et y = 1600. Le script `ops/make_stories_v2.py` et sa bibliothèque `ops/tfx.py` produisent exactement ce style.
 - Les phrases : en anglais, courtes, sans tiret long, sans spoiler (ni sphère, ni cratère, ni planète, ni fin de l'épisode), en lien avec la publication du jour.
 - Les enregistrer dans `stories/day_NN/`, les ajouter à `schedule.json`, committer et pousser avant de les programmer.
 

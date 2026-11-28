@@ -9,12 +9,13 @@
    "date": "2026-11-28",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_01/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_01/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Terminus Episode 1 Coming Soon",
+   "alt": "TERMINUS story: A Boy. A Condemned Man. / Episode 1 · Coming Soon",
    "caption": "",
    "buffer_id": "6b0ac502b793a21e71dfa25b",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "post02_poster_the_light",
@@ -34,9 +35,9 @@
    "date": "2026-11-28",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/TERMINUS_TEASER_01_THE_UNKNOWN_TEXT_EN_9x16_20s_v01.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_01_TEASER_UNKNOWN_9x16_v02.mp4"
    ],
-   "caption": "Some distances were never meant to be crossed.\n\nTERMINUS, an original animated series. Episode 1 is coming.\nFollow @terminus.nc so you don't miss it.\n\n#terminus #animatedseries #scifi #animation #originalseries #indieanimation",
+   "caption": "Some distances were never meant to be crossed.\n\nA boy who lost his mother. A man the world wants erased. One morning on Yonaguni.\n\nTERMINUS, an original animated series. Episode 1 is coming.\nFollow @terminus.nc so you don't miss it.\n\n#terminus #animatedseries #scifi #animation #originalseries #indieanimation",
    "buffer_id": "6b0ac51a8e7dd71de78867a4",
    "status": "scheduled"
   },
@@ -46,12 +47,13 @@
    "date": "2026-11-28",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_01/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_01/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Meet Jona.",
+   "alt": "TERMINUS story: Jona. 10. / His Mother Vanished Two Years Ago Today",
    "caption": "",
    "buffer_id": "6b0ac51a8e7dd71de7886801",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "story_d01_3",
@@ -59,12 +61,13 @@
    "date": "2026-11-28",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_01/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_01/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: One Of Them Is A Killer. Who Do You Trust?",
+   "alt": "TERMINUS story: One Of Them Is A Killer. / Who Do You Trust?",
    "caption": "",
    "buffer_id": "6b0ac51bb8ec87c6cec21e58",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "story_d02_1",
@@ -72,12 +75,13 @@
    "date": "2026-11-29",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_02/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_02/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Masaki. Scheduled For Deletion.",
+   "alt": "TERMINUS story: Masaki. / Scheduled For Deletion",
    "caption": "",
    "buffer_id": "6b0ac51bb8ec87c6cec21e9c",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "story_d02_2",
@@ -85,12 +89,13 @@
    "date": "2026-11-29",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_02/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_02/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: \"The Spider Does Nothing But Wait.\"",
+   "alt": "TERMINUS story: The Spider Does Nothing But Wait. / He Has Been Watching For Years",
    "caption": "",
    "buffer_id": "6b0ac51c8e7dd71de78868a4",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "story_d02_3",
@@ -98,12 +103,13 @@
    "date": "2026-11-29",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_02/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_02/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: What Has He Been Waiting For?",
+   "alt": "TERMINUS story: His Guards Are The Ones Shaking. / Terminus · Episode 1",
    "caption": "",
    "buffer_id": "6b0ac51cc6d7f1e7223e0e22",
-   "status": "scheduled"
+   "status": "scheduled",
+   "media_type": "video"
   },
   {
    "id": "story_d03_1",
@@ -111,12 +117,13 @@
    "date": "2026-11-30",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_03/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_03/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Eve Found The Solution. Then She Disappeared.",
+   "alt": "TERMINUS story: Eve. / She Found The Solution",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "post03_reel_eve",
@@ -124,9 +131,9 @@
    "date": "2026-11-30",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/REEL_06_THE_SOLUTION_9x16_v01.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_03_THE_SOLUTION_9x16_v02.mp4"
    ],
-   "caption": "\"I have found the solution.\"\n\nTwo years ago, Eve said these words. Then she disappeared.\nWhat did she find under the surface?\n\n#terminus #scifi #animatedseries #mystery #animation #yonaguni",
+   "caption": "\"I have found the solution.\"\n\nTwo years ago, Eve said these words. Then she vanished without a trace.\nHer son Jona is 10. He still waits for her.\n\n#terminus #scifi #animatedseries #mystery #animation #yonaguni",
    "buffer_id": "6b0ac51d8e7dd71de78868f7",
    "status": "scheduled"
   },
@@ -136,12 +143,13 @@
    "date": "2026-11-30",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_03/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_03/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: \"I Have Heard What The Cosmos Was Whispering.\"",
+   "alt": "TERMINUS story: The Key Was Beneath The Surface. / What Did She Hear?",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d03_3",
@@ -149,12 +157,13 @@
    "date": "2026-11-30",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_03/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_03/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: The Key Was Hidden Beneath The Surface.",
+   "alt": "TERMINUS story: Two Years Ago, She Vanished. / No One Knows Where",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d04_1",
@@ -162,12 +171,13 @@
    "date": "2026-12-01",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_04/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_04/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Yonaguni. A Quiet House.",
+   "alt": "TERMINUS story: Home. / A Tiny Island Off Yonaguni",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d04_2",
@@ -175,12 +185,13 @@
    "date": "2026-12-01",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_04/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_04/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Two Years Of Silence.",
+   "alt": "TERMINUS story: Two Years Of Silence. / A Quiet House, An Empty Chair",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d04_3",
@@ -188,12 +199,13 @@
    "date": "2026-12-01",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_04/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_04/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: A Morning Like Any Other.",
+   "alt": "TERMINUS story: Some Doors Stay Closed. / What Is Behind It?",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d05_1",
@@ -201,12 +213,13 @@
    "date": "2026-12-02",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_05/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_05/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: They Decide Who Gets Erased.",
+   "alt": "TERMINUS story: They Decide Who Gets Erased. / The Triumvirate",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "post04_carousel_characters",
@@ -221,7 +234,7 @@
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_5_the_triumvirate.jpg",
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_6_blind_spot.jpg"
    ],
-   "caption": "Six names you'll need to remember.\n\nJONA. His mother vanished two years ago today.\nMASAKI. The most dangerous man in the system. Scheduled for deletion.\nEVE. She found the solution. Then she disappeared.\nJEFF. A father who never closed the investigation.\nTHE TRIUMVIRATE. They decide who gets erased.\nBLIND SPOT. Independent investigations, uncovered truths.\n\nWho do you trust? Tell us in the comments.\n\n#terminus #characterdesign #animatedseries #scifi #animation",
+   "caption": "Six names you'll need to remember.\n\nJONA, 10. His mother vanished two years ago today.\nMASAKI. The most dangerous prisoner on Yonaguni. Scheduled for deletion.\nEVE. She found the solution. Then she disappeared.\nJEFF. A father who never stopped looking.\nTHE TRIUMVIRATE. They decide who gets erased.\nBLIND SPOT. Independent investigations, uncovered truths.\n\nWho do you trust? Tell us in the comments.\n\n#terminus #characterdesign #animatedseries #scifi #animation",
    "buffer_id": null,
    "status": "todo"
   },
@@ -231,12 +244,13 @@
    "date": "2026-12-02",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_05/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_05/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: The Chamber Is Ready.",
+   "alt": "TERMINUS story: The Chamber Is Ready. / Today Is A Great Day",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d05_3",
@@ -244,12 +258,13 @@
    "date": "2026-12-02",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_05/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_05/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: \"It'S Time To Clear The Decks.\"",
+   "alt": "TERMINUS story: The Satellite Is Aligned. / On One Man",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d06_1",
@@ -257,12 +272,13 @@
    "date": "2026-12-03",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_06/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_06/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Jeff. Two Years Without Answers.",
+   "alt": "TERMINUS story: Jeff. / He Never Stopped Looking",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d06_2",
@@ -270,12 +286,13 @@
    "date": "2026-12-03",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_06/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_06/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Blind Spot. Independent Investigations.",
+   "alt": "TERMINUS story: Blind Spot. / Independent Investigations",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d06_3",
@@ -283,12 +300,13 @@
    "date": "2026-12-03",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_06/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_06/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: One Morning At The Market.",
+   "alt": "TERMINUS story: Stay Here. I'Ll Be Right Back. / One Morning At The Market",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d07_1",
@@ -296,12 +314,13 @@
    "date": "2026-12-04",
    "time": "17:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_07/story_1.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_07/story_1.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Some Distances Were Never Meant To Be Crossed.",
+   "alt": "TERMINUS story: Today, He Followed A Seagull. / Terminus · Episode 1",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "post05_reel_spider",
@@ -309,9 +328,9 @@
    "date": "2026-12-04",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/REEL_05_THE_SPIDER_9x16_v02.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_05_THE_SPIDER_9x16_v02.mp4"
    ],
-   "caption": "\"The spider does nothing but wait.\"\n\nThey gave Masaki years to watch them. That was their mistake.\n\n#terminus #villain #antihero #animation #scifi #animatedseries",
+   "caption": "\"The spider does nothing but wait.\"\n\nThey gave Masaki years to watch them. Every guard, every door, every flicker of the lights.\nThat was their mistake.\n\n#terminus #villain #antihero #animation #scifi #animatedseries",
    "buffer_id": null,
    "status": "todo"
   },
@@ -321,12 +340,13 @@
    "date": "2026-12-04",
    "time": "19:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_07/story_2.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_07/story_2.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: A Boy. A Condemned Man.",
+   "alt": "TERMINUS story: Some Distances Were Never Meant To Be Crossed. / Coming Soon",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "story_d07_3",
@@ -334,12 +354,13 @@
    "date": "2026-12-04",
    "time": "21:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories/day_07/story_3.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v2/day_07/story_3.mp4"
    ],
-   "alt": "TERMINUS story frame. Text: Episode 1 Coming Soon Follow @Terminus.Nc",
+   "alt": "TERMINUS story: Episode 1 Coming Soon. / Follow @Terminus.Nc",
    "caption": "",
    "buffer_id": null,
-   "status": "todo"
+   "status": "todo",
+   "media_type": "video"
   },
   {
    "id": "post06_teaser_bond",
@@ -347,9 +368,9 @@
    "date": "2026-12-06",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/TERMINUS_TEASER_02_THE_BOND_TEXT_EN_9x16_20s_v01.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_06_TEASER_BOND_9x16_v02.mp4"
    ],
-   "caption": "He was supposed to disappear. The kid was supposed to be at the market.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation",
+   "caption": "How far would you go for someone you love?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation",
    "buffer_id": null,
    "status": "todo"
   },
@@ -366,7 +387,7 @@
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_5.jpg",
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_6.jpg"
    ],
-   "caption": "Yonaguni. The last island before the open sea.\nFishing boats, a morning market, a quiet house with a pond.\nAnd something that has been waiting under the surface.\n\nSwipe through the world of TERMINUS.\n\n#terminus #backgroundart #yonaguni #animation #worldbuilding #scifi",
+   "caption": "A tiny island off Yonaguni. A quiet house, a koi pond, a door nobody opens.\nEvery morning, a ferry to the big island and its market.\nAnd somewhere on Yonaguni, a prison.\n\nSwipe through the world of TERMINUS.\n\n#terminus #backgroundart #yonaguni #animation #worldbuilding #scifi",
    "buffer_id": null,
    "status": "todo"
   },
@@ -376,7 +397,7 @@
    "date": "2026-12-10",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/REEL_07_CLEAR_THE_DECKS_9x16_v01.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_08_CLEAR_THE_DECKS_9x16_v02.mp4"
    ],
    "caption": "\"It's time to clear the decks.\"\n\nThey have a chamber. They have a satellite. They have a name on the list.\n\n#terminus #scifi #animatedseries #animation #conspiracy",
    "buffer_id": null,
@@ -390,7 +411,7 @@
    "media": [
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/09_poster_split_face/09_poster_split_face.jpg"
    ],
-   "caption": "One of them has killed hundreds. The other one is just a kid.\nThey are about to need each other.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #characterdesign",
+   "caption": "One of them has killed hundreds. The other one is 10.\nThey are about to need each other.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #characterdesign",
    "buffer_id": null,
    "status": "todo"
   },
@@ -431,9 +452,9 @@
    "date": "2026-12-18",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels/TERMINUS_TEASER_04_THE_IMPOSSIBLE_TEXT_EN_9x16_20s_v01.mp4"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_12_TEASER_IMPOSSIBLE_9x16_v02.mp4"
    ],
-   "caption": "Impossible is just a password.\n\nTERMINUS, Episode 1. Follow @terminus.nc and turn on notifications.\n\n#terminus #animatedseries #scifi #animation",
+   "caption": "The impossible is just the beginning.\n\nTERMINUS, Episode 1. Follow @terminus.nc and turn on notifications.\n\n#terminus #animatedseries #scifi #animation #originalseries",
    "buffer_id": null,
    "status": "todo"
   },

@@ -19,5 +19,131 @@
   "file": "stories_v2/day_01/story_3.mp4",
   "text": "ONE OF THEM IS A KILLER. / WHO DO YOU TRUST?",
   "source": "split"
+ },
+ {
+  "day": 2,
+  "n": 1,
+  "file": "stories_v2/day_02/story_1.mp4",
+  "text": "MASAKI. / SCHEDULED FOR DELETION",
+  "source": "masaki"
+ },
+ {
+  "day": 2,
+  "n": 2,
+  "file": "stories_v2/day_02/story_2.mp4",
+  "text": "THE SPIDER DOES NOTHING BUT WAIT. / HE HAS BEEN WATCHING FOR YEARS",
+  "source": "spider"
+ },
+ {
+  "day": 2,
+  "n": 3,
+  "file": "stories_v2/day_02/story_3.mp4",
+  "text": "HIS GUARDS ARE THE ONES SHAKING. / TERMINUS · EPISODE 1",
+  "source": "guards"
+ },
+ {
+  "day": 3,
+  "n": 1,
+  "file": "stories_v2/day_03/story_1.mp4",
+  "text": "EVE. / SHE FOUND THE SOLUTION",
+  "source": "eve"
+ },
+ {
+  "day": 3,
+  "n": 2,
+  "file": "stories_v2/day_03/story_2.mp4",
+  "text": "THE KEY WAS BENEATH THE SURFACE. / WHAT DID SHE HEAR?",
+  "source": "jelly"
+ },
+ {
+  "day": 3,
+  "n": 3,
+  "file": "stories_v2/day_03/story_3.mp4",
+  "text": "TWO YEARS AGO, SHE VANISHED. / NO ONE KNOWS WHERE",
+  "source": "vanished"
+ },
+ {
+  "day": 4,
+  "n": 1,
+  "file": "stories_v2/day_04/story_1.mp4",
+  "text": "HOME. / A TINY ISLAND OFF YONAGUNI",
+  "source": "house"
+ },
+ {
+  "day": 4,
+  "n": 2,
+  "file": "stories_v2/day_04/story_2.mp4",
+  "text": "TWO YEARS OF SILENCE. / A QUIET HOUSE, AN EMPTY CHAIR",
+  "source": "pond"
+ },
+ {
+  "day": 4,
+  "n": 3,
+  "file": "stories_v2/day_04/story_3.mp4",
+  "text": "SOME DOORS STAY CLOSED. / WHAT IS BEHIND IT?",
+  "source": "door"
+ },
+ {
+  "day": 5,
+  "n": 1,
+  "file": "stories_v2/day_05/story_1.mp4",
+  "text": "THEY DECIDE WHO GETS ERASED. / THE TRIUMVIRATE",
+  "source": "trium"
+ },
+ {
+  "day": 5,
+  "n": 2,
+  "file": "stories_v2/day_05/story_2.mp4",
+  "text": "THE CHAMBER IS READY. / TODAY IS A GREAT DAY",
+  "source": "chamber"
+ },
+ {
+  "day": 5,
+  "n": 3,
+  "file": "stories_v2/day_05/story_3.mp4",
+  "text": "THE SATELLITE IS ALIGNED. / ON ONE MAN",
+  "source": "satellite"
+ },
+ {
+  "day": 6,
+  "n": 1,
+  "file": "stories_v2/day_06/story_1.mp4",
+  "text": "JEFF. / HE NEVER STOPPED LOOKING",
+  "source": "jeff"
+ },
+ {
+  "day": 6,
+  "n": 2,
+  "file": "stories_v2/day_06/story_2.mp4",
+  "text": "BLIND SPOT. / INDEPENDENT INVESTIGATIONS",
+  "source": "blindspot"
+ },
+ {
+  "day": 6,
+  "n": 3,
+  "file": "stories_v2/day_06/story_3.mp4",
+  "text": "STAY HERE. I'LL BE RIGHT BACK. / ONE MORNING AT THE MARKET",
+  "source": "market"
+ },
+ {
+  "day": 7,
+  "n": 1,
+  "file": "stories_v2/day_07/story_1.mp4",
+  "text": "TODAY, HE FOLLOWED A SEAGULL. / TERMINUS · EPISODE 1",
+  "source": "seagull"
+ },
+ {
+  "day": 7,
+  "n": 2,
+  "file": "stories_v2/day_07/story_2.mp4",
+  "text": "SOME DISTANCES WERE NEVER MEANT TO BE CROSSED. / COMING SOON",
+  "source": "eye"
+ },
+ {
+  "day": 7,
+  "n": 3,
+  "file": "stories_v2/day_07/story_3.mp4",
+  "text": "EPISODE 1 COMING SOON. / FOLLOW @TERMINUS.NC",
+  "source": "keyart"
  }
 ]
