@@ -1,0 +1,58 @@
+# Runbook — pilotage quotidien de @terminus.nc
+
+Ce fichier est lu chaque jour par la tâche programmée « Terminus Instagram, pilotage quotidien ».
+Il décrit ce qu'elle doit faire, dans l'ordre. Les rapports sont écrits en français ; tout ce qui est publié est en anglais.
+
+## Contexte
+
+- Compte : Instagram @terminus.nc (compte Créateur), série animée TERMINUS, réalisée par NUKEBOX et produite par Narrative Coders.
+- Publication : Buffer, organisation `6b07595b397d12f840a183ba`, canal Instagram `6b0aa0018541f09ecbd0f59f`, fuseau Europe/Paris.
+- Médias : ce dépôt public, servis par `https://raw.githubusercontent.com/narrativecoder/nc-alice/main/<chemin>`.
+- Calendrier : `ops/schedule.json` (une entrée par publication, avec `status` : todo, scheduled, sent, failed, skipped).
+- Forfait Buffer gratuit : 10 publications programmées au maximum en même temps.
+
+## Étapes
+
+### 1. Synchroniser
+- `list_posts` sur le canal Instagram : pour chaque entrée de `schedule.json` qui a un `buffer_id`, mettre à jour `status` (sent, failed, scheduled).
+- Une publication `failed` : noter l'erreur dans le rapport, ne pas la reprogrammer en boucle (une seule nouvelle tentative, le lendemain, au même horaire).
+
+### 2. Remplir la file
+- Programmer, dans l'ordre chronologique, les entrées `todo` des 3 prochains jours, sans dépasser 10 publications programmées au total.
+- Une entrée `todo` dont la date est passée : la décaler au prochain créneau libre du même type (story 17 h, 19 h ou 21 h ; post ou Reel 18 h) et le noter dans le rapport.
+- Formats Buffer (`create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` avec l'offset de Europe/Paris) :
+  - story : un `image`, `metadata.instagram = {type: story, shouldShareToFeed: false, isAiGenerated: true}`, **aucun texte** (un texte ou un sticker fait basculer en simple rappel).
+  - reel : un `video`, `{type: reel, shouldShareToFeed: true, isAiGenerated: true}`, légende dans `text`.
+  - post et carousel : une ou plusieurs `image`, `{type: post, shouldShareToFeed: true, isAiGenerated: true}`, légende dans `text`.
+  - Chaque image a un `altText` en anglais qui décrit l'image.
+- Écrire le `buffer_id` et `status: scheduled` dans `schedule.json`.
+
+### 3. Fabriquer les stories quand le stock s'épuise
+- Les stories des jours 1 à 7 sont prêtes. À partir du jour 8, s'il reste moins de 2 jours de stories programmables, en fabriquer 3 par jour à partir des images du dépôt (`posts/`, `stories/`), au format 1080 × 1920 : fond flou assombri, image au centre, une phrase courte en capitales (Poppins Bold si disponible, sinon une police sans empattement grasse), texte entre y = 1300 et y = 1600.
+- Les phrases : en anglais, courtes, sans tiret long, sans spoiler (ni sphère, ni cratère, ni planète, ni fin de l'épisode), en lien avec la publication du jour.
+- Les enregistrer dans `stories/day_NN/`, les ajouter à `schedule.json`, committer et pousser avant de les programmer.
+
+### 4. Mesurer
+- `get_aggregated_post_metrics` sur le canal Instagram : la veille et les 7 derniers jours.
+- Relever ce qui a le mieux marché (portée, interactions) et ce qui a décroché.
+
+### 5. Préparer l'engagement du jour (à faire par Goulwen, jamais automatiquement)
+- Ne jamais s'abonner, aimer, commenter ou envoyer de message à la place du compte : c'est contraire aux règles d'Instagram et un compte neuf se fait restreindre.
+- Proposer 10 comptes à suivre (créateurs d'animation indépendante, films et séries faits avec l'IA, fans d'anime et de science-fiction, de taille comparable ou un peu au-dessus), trouvés par recherche web, avec le lien et une ligne sur pourquoi.
+- Rédiger 5 à 8 commentaires prêts à coller, pour des posts récents de ces comptes ou de comptes du même univers : en anglais, 1 à 3 phrases, une seule idée, précis sur le post, respectueux, jamais d'insulte, jamais de « great post », jamais de mention de Terminus ni de lien. Pas de tiret long ni de formule toute faite.
+- Ne pas recommenter les mêmes comptes deux jours de suite.
+
+### 6. Rendre compte
+- Écrire `reports/AAAA-MM-JJ.md` en français :
+  1. Ce qui a été publié depuis le dernier rapport, et ce qui a échoué.
+  2. Ce qui est programmé pour les 3 prochains jours.
+  3. Les chiffres (abonnés si visibles, portée, interactions) et leur évolution.
+  4. La liste d'engagement du jour (comptes à suivre, commentaires à coller).
+  5. Trois axes d'amélioration concrets, et une proposition pour rendre la page plus convaincante (accroches, rythme, formats, collaborations).
+- Committer `ops/schedule.json`, les nouvelles stories et le rapport, puis pousser.
+- Terminer par un résumé de 5 lignes du rapport.
+
+## Interdits
+- Supprimer ou modifier une publication déjà en ligne, changer les réglages du compte, répondre à des messages privés.
+- Publier un contenu qui n'est pas dans `schedule.json` ou fabriqué selon l'étape 3.
+- Toute action payante (forfait Buffer, publicité).
