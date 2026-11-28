@@ -1,0 +1,23 @@
+[
+ {
+  "day": 1,
+  "n": 1,
+  "file": "stories_v2/day_01/story_1.mp4",
+  "text": "A BOY. A CONDEMNED MAN. / EPISODE 1 · COMING SOON",
+  "source": "keyart"
+ },
+ {
+  "day": 1,
+  "n": 2,
+  "file": "stories_v2/day_01/story_2.mp4",
+  "text": "JONA. 10. / HIS MOTHER VANISHED TWO YEARS AGO TODAY",
+  "source": "jona"
+ },
+ {
+  "day": 1,
+  "n": 3,
+  "file": "stories_v2/day_01/story_3.mp4",
+  "text": "ONE OF THEM IS A KILLER. / WHO DO YOU TRUST?",
+  "source": "split"
+ }
+]
