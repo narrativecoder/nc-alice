@@ -11,6 +11,16 @@ Il décrit ce qu'elle doit faire, dans l'ordre. Les rapports sont écrits en fra
 - Calendrier : `ops/schedule.json` (une entrée par publication, avec `status` : todo, scheduled, sent, failed, skipped).
 - Forfait Buffer gratuit : 10 publications programmées au maximum en même temps.
 
+## Références à lire avant tout texte ou visuel
+- Le scénario complet n'est pas dans ce dépôt public, pour ne rien divulgâcher. Règles à respecter :
+  - personnages et éléments utilisables librement : Jona, Jeff, Eve (sa voix et sa disparition), Masaki en prison et son monologue, le Triumvirat et sa salle de contrôle, l'équipe d'enquêteurs Blind Spot, l'île de Yonaguni, la traversée, le marché ;
+  - jamais Masaki et Jona ensemble dans une vidéo, rien de ce qui se passe dans l'épisode après 9 min 44 s, et aucune explication de ce que fait la machine du Triumvirat ;
+  - en cas de doute sur un visuel ou une phrase, ne pas le publier et le signaler dans le rapport.
+- Charte visuelle validée par Goulwen le 28 novembre 2026 :
+  - typographie **Barlow Condensed** (SemiBold pour les titres, en capitales très espacées, blanc bleuté avec un léger halo) ; sous-titres en **Barlow Medium**, en minuscules, ombre douce, sans bandeau ;
+  - effets d'apparition des titres dans les Reels : **glitch** (décalage rouge et bleu, tranches, ligne de balayage) et **mots qui claquent** (chaque mot arrive avec flash et léger tremblement) ;
+  - logo : le logo officiel détouré (`logo_v04.png`), grand, sur une **plaque sombre aux bords bleutés posée sur un verre dépoli léger** (peu opaque) ; le logo `cover_v01.png` en carton de fin.
+
 ## Étapes
 
 ### 1. Synchroniser
