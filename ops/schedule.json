@@ -227,12 +227,12 @@
    "date": "2026-12-02",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_1_jona.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_2_masaki.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_3_eve.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_4_jeff.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_5_the_triumvirate.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/04_carousel_meet_the_characters/slide_6_blind_spot.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_1.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_2.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_3.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_4.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_5.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/04_carousel_meet_the_characters/slide_6.jpg"
    ],
    "caption": "Six names you'll need to remember.\n\nJONA, 10. His mother vanished two years ago today.\nMASAKI. The most dangerous prisoner on Yonaguni. Scheduled for deletion.\nEVE. She found the solution. Then she disappeared.\nJEFF. A father who never stopped looking.\nTHE TRIUMVIRATE. They decide who gets erased.\nBLIND SPOT. Independent investigations, uncovered truths.\n\nWho do you trust? Tell us in the comments.\n\n#terminus #characterdesign #animatedseries #scifi #animation",
    "buffer_id": null,
@@ -380,12 +380,12 @@
    "date": "2026-12-08",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_1.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_2.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_3.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_4.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_5.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/07_carousel_the_world/slide_6.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_1.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_2.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_3.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_4.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_5.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/07_carousel_the_world/slide_6.jpg"
    ],
    "caption": "A tiny island off Yonaguni. A quiet house, a koi pond, a door nobody opens.\nEvery morning, a ferry to the big island and its market.\nAnd somewhere on Yonaguni, a prison.\n\nSwipe through the world of TERMINUS.\n\n#terminus #backgroundart #yonaguni #animation #worldbuilding #scifi",
    "buffer_id": null,
@@ -437,10 +437,10 @@
    "date": "2026-12-16",
    "time": "18:00",
    "media": [
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/11_carousel_how_its_made/slide_1.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/11_carousel_how_its_made/slide_2.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/11_carousel_how_its_made/slide_3.jpg",
-    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts/11_carousel_how_its_made/slide_4.jpg"
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/11_carousel_how_its_made/slide_1.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/11_carousel_how_its_made/slide_2.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/11_carousel_how_its_made/slide_3.jpg",
+    "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v2/11_carousel_how_its_made/slide_4.jpg"
    ],
    "caption": "How do you make an animated series with a team you can count on one hand?\n\nCharacter sheet, green screen, composite, final shot.\nTERMINUS is directed by NUKEBOX and produced by Narrative Coders with an AI-native pipeline, shot by shot.\n\nQuestions about the process? Ask below, we answer everything.\n\n#terminus #aianimation #aifilmmaking #behindthescenes #animation #indieanimation",
    "buffer_id": null,
