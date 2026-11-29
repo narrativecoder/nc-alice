@@ -14,7 +14,7 @@
    "alt": "TERMINUS story: A Boy. A Condemned Man. / Episode 1 · Coming Soon",
    "caption": "",
    "buffer_id": "6b0ac502b793a21e71dfa25b",
-   "status": "scheduled",
+   "status": "sent",
    "media_type": "video"
   },
   {
@@ -39,7 +39,7 @@
    ],
    "caption": "Some distances were never meant to be crossed.\n\nA boy who lost his mother. A man the world wants erased. One morning on Yonaguni.\n\nTERMINUS, an original animated series. Episode 1 is coming.\nFollow @terminus.nc so you don't miss it.\n\n#terminus #animatedseries #scifi #animation #originalseries #indieanimation",
    "buffer_id": "6b0ac51a8e7dd71de78867a4",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "story_d01_2",
@@ -52,7 +52,7 @@
    "alt": "TERMINUS story: Jona. 10. / His Mother Vanished Two Years Ago Today",
    "caption": "",
    "buffer_id": "6b0ac51a8e7dd71de7886801",
-   "status": "scheduled",
+   "status": "sent",
    "media_type": "video"
   },
   {
@@ -66,7 +66,7 @@
    "alt": "TERMINUS story: One Of Them Is A Killer. / Who Do You Trust?",
    "caption": "",
    "buffer_id": "6b0ac51bb8ec87c6cec21e58",
-   "status": "scheduled",
+   "status": "sent",
    "media_type": "video"
   },
   {
@@ -121,8 +121,8 @@
    ],
    "alt": "TERMINUS story: Eve. / She Found The Solution",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beb9c16ff01c0e510fe2e",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
@@ -147,8 +147,8 @@
    ],
    "alt": "TERMINUS story: The Key Was Beneath The Surface. / What Did She Hear?",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beb9d7efd61abd3214a74",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
@@ -161,8 +161,8 @@
    ],
    "alt": "TERMINUS story: Two Years Ago, She Vanished. / No One Knows Where",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beb9e7efd61abd3214abe",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
@@ -175,8 +175,8 @@
    ],
    "alt": "TERMINUS story: Home. / A Tiny Island Off Yonaguni",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beb9f16ff01c0e510fee7",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
@@ -189,8 +189,8 @@
    ],
    "alt": "TERMINUS story: Two Years Of Silence. / A Quiet House, An Empty Chair",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beb9f247644ad4c430c4d",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
@@ -203,8 +203,8 @@
    ],
    "alt": "TERMINUS story: Some Doors Stay Closed. / What Is Behind It?",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0beba026fc92a50f116c13",
+   "status": "scheduled",
    "media_type": "video"
   },
   {
