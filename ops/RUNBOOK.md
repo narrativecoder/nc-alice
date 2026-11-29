@@ -21,6 +21,20 @@ Il décrit ce qu'elle doit faire, dans l'ordre. Les rapports sont écrits en fra
   - effets d'apparition des titres dans les Reels : **glitch** (décalage rouge et bleu, tranches, ligne de balayage) et **mots qui claquent** (chaque mot arrive avec flash et léger tremblement) ;
   - logo : le logo officiel détouré (`logo_v04.png`), grand, sur une **plaque sombre aux bords bleutés posée sur un verre dépoli léger** (peu opaque) ; le logo `cover_v01.png` en carton de fin.
 
+## Deux registres, moitié-moitié (consigne de Goulwen, 29 novembre 2026)
+
+Toutes les prochaines stories, tous les prochains Reels et posts vidéo alternent deux registres, à parts égales :
+
+- **Type A** : montage très nerveux, calé à l'image sur la musique, regards verrouillés, passes négatif, seuil et violet, mots qui claquent. Référence de niveau : « virtuose ».
+- **Type B** : à l'opposé, contemplatif. Deux ou trois plans longs, léger travelling, fondus, une seule phrase en petit, logo discret, musique calme.
+
+Règles :
+- Dans `schedule.json`, chaque entrée porte `register` : `A`, `B`, ou `null` pour les contenus du calendrier d'origine (scènes dialoguées, carrousels, affiches).
+- Sur une même journée, alterner A et B ; sur 7 jours glissants, viser autant de A que de B parmi les stories et parmi les Reels.
+- Les pièces A et B sont dans `ab/`. Elles sont fabriquées par lots depuis la conversation nc-alice, à partir de l'épisode et du dossier MUSIC, qui ne sont pas dans ce dépôt : **la tâche quotidienne ne peut pas en fabriquer**.
+- Quand il reste moins de 2 jours de pièces A/B à programmer, le signaler en tête du rapport (« stock A/B bas ») et, en attendant le lot suivant, compléter avec les stories de l'étape 3.
+- Ne jamais programmer deux fois la même pièce comme Reel. Une pièce peut passer une fois en story et une fois en Reel.
+
 ## Étapes
 
 ### 1. Synchroniser
