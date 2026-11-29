@@ -28,6 +28,13 @@ Toutes les prochaines stories, tous les prochains Reels et posts vidéo alternen
 - **Type A** : montage très nerveux, calé à l'image sur la musique, regards verrouillés, passes négatif, seuil et violet, mots qui claquent. Référence de niveau : « virtuose ».
 - **Type B** : à l'opposé, contemplatif. Deux ou trois plans longs, léger travelling, fondus, une seule phrase en petit, logo discret, musique calme.
 
+Règles de cadrage, de fin et de son (consignes de Goulwen, 29 novembre 2026), valables pour **toutes** les publications :
+- **Le sujet est toujours centré, et un visage n'est jamais coupé.** Si un visage est plus large que le cadre vertical, l'image est montrée en bande centrée sur un fond flou d'elle-même, jamais recadrée dans le visage. Aucun texte ne passe sur un visage.
+- **Chaque pièce de type B se termine par une belle couverture** tirée du pack marketing (affiches verticales), avec le logo TERMINUS bien visible sur sa plaque. À défaut, la couverture TERMINUS (`cover_v01.png`).
+- **Le logo n'est jamais posé sur un personnage** : il va dans une zone libre de l'affiche (ciel, nuages, décor).
+- **De la musique sur tous les contenus vidéo** (stories, Reels, teasers), sauf éventuellement quand il y a des dialogues : une scène dialoguée garde le son de l'épisode. Les stories fabriquées à l'étape 3 reçoivent un des extraits de `ops/music/` (14 s, tirés des musiques de la série), coupé à la durée de la story avec un fondu de sortie, en changeant d'extrait d'une story à l'autre. Une image fixe ou un carrousel ne peut pas porter de musique via Buffer : le noter dans le rapport.
+
+
 Règles :
 - Dans `schedule.json`, chaque entrée porte `register` : `A`, `B`, ou `null` pour les contenus du calendrier d'origine (scènes dialoguées, carrousels, affiches).
 - Sur une même journée, alterner A et B ; sur 7 jours glissants, viser autant de A que de B parmi les stories et parmi les Reels.
