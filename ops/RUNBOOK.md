@@ -53,6 +53,10 @@ Règles :
   - Écartées (logo ou texte sur un visage, ou Masaki et Jona ensemble) : les stories des jours 1 et 2, `day_03/story_1`, `day_05/story_1`, `day_06/story_1`, `day_06/story_3`, `day_07/story_3`.
 - **Champ `hold`** : une entrée qui porte `hold` n'est jamais programmée ; elle attend la validation de Goulwen.
 - **Lot de Reels v3** (`reels_v3/`, 20 Reels, 10 A et 10 B, du 8 au 31/12) : fabriqués le 30/11 avec `ops/make_reels_v3.py` à partir des seules images fixes du dépôt et des extraits de `ops/music/`, parce que l'épisode n'était pas accessible. Si l'épisode devient disponible, les Reels A de ce lot sont à refaire à partir des vraies images.
+- **Logo option 3 « Faisceau »** (choix de Goulwen, 30/11) : sur les stories, le logo TERMINUS est posé en haut, dans une zone libre au-dessus de l'image, et arrive par un faisceau violet vertical (descente, flash, logo chauffé à blanc qui refroidit). Jamais de plaque, jamais sur un visage ni sur un personnage. Script : `ops/make_stories_v3.py` (sorties `stories_v3/`, musique incluse).
+- **Glimpses** (consigne de Goulwen, 30/11) : des éclats fréquents de la scène de baston (prison) et de la fin juste avant la téléportation, en coupes modernes (zoom, flash, whip, RGB split, négatif violet), calés sur les temps de la musique « chase ». Pièces longues `ab/TERMINUS_A4_*` et `ab/TERMINUS_A5_*` ; éclats de 1,2 s `ab/bursts/GLIMPSE_FIGHT|VIOLET|MIX.mp4`, ajoutés en fin de certaines stories (v3 J5-3, J6-3, J7-2). Script : `ops/make_glimpse.py` (tourne sur la machine de Goulwen, il lit l'épisode).
+  - Spoilers : plans seuls uniquement (yeux de Jona, visage de Masaki, Jeff qui court vers le vortex, faisceau du satellite, ciel violet). Jamais Masaki et Jona ensemble, jamais le dôme ni le cratère.
+- Stories validées ajoutées à la boucle : toutes les `stories_v3/day_05..07/story_N.mp4` (elles remplacent leurs versions `stories_v2` dans la boucle).
 - Le logo officiel détouré (blanc) est dans `ops/assets/logo_white.png`.
 
 ## Étapes
