@@ -43,6 +43,18 @@ Règles :
 - Quand il reste moins de 2 jours de pièces A/B à programmer, le signaler en tête du rapport (« stock A/B bas ») et, en attendant le lot suivant, compléter avec les stories de l'étape 3.
 - Ne jamais programmer deux fois la même pièce comme Reel. Une pièce peut passer une fois en story et une fois en Reel.
 
+## Rythme et visuels (consignes de Goulwen, 30 novembre 2026)
+
+- **Un Reel par jour**, à 18 h ; les jours où un post ou un carrousel est déjà à 18 h, le Reel passe à 12 h 30. Jamais deux Reels le même jour.
+- **Une seule story par jour**, à 19 h, tant que le compte a moins de 100 abonnés (les stories ne touchent que les abonnés).
+- **Jamais la même pièce en Reel et en story le même jour.**
+- **Boucle des stories jusqu'au 31 décembre** : quand la série de stories est épuisée, on reposte en boucle les stories validées (liste ci-dessous) au lieu d'en fabriquer. Les entrées `story_loop_MMJJ` de `schedule.json` le font déjà jusqu'au 31/12 ; au-delà, prolonger la boucle dans le même ordre, sans repasser une pièce A/B en story (une pièce A/B ne passe qu'une fois en story).
+  - Stories validées pour la boucle (musique incluse, logo jamais sur un visage) : `stories_v2/day_05/story_3_music.mp4`, `day_07/story_1_music.mp4`, `day_07/story_2_music.mp4`, `day_06/story_2_music.mp4`, `day_03/story_2_music.mp4`, `day_03/story_3_music.mp4`, `day_04/story_1_music.mp4`, `day_04/story_2_music.mp4`, `day_04/story_3_music.mp4`, `day_05/story_2_music.mp4`.
+  - Écartées (logo ou texte sur un visage, ou Masaki et Jona ensemble) : les stories des jours 1 et 2, `day_03/story_1`, `day_05/story_1`, `day_06/story_1`, `day_06/story_3`, `day_07/story_3`.
+- **Champ `hold`** : une entrée qui porte `hold` n'est jamais programmée ; elle attend la validation de Goulwen.
+- **Lot de Reels v3** (`reels_v3/`, 20 Reels, 10 A et 10 B, du 8 au 31/12) : fabriqués le 30/11 avec `ops/make_reels_v3.py` à partir des seules images fixes du dépôt et des extraits de `ops/music/`, parce que l'épisode n'était pas accessible. Si l'épisode devient disponible, les Reels A de ce lot sont à refaire à partir des vraies images.
+- Le logo officiel détouré (blanc) est dans `ops/assets/logo_white.png`.
+
 ## Étapes
 
 ### 1. Synchroniser
@@ -60,6 +72,7 @@ Règles :
 - Écrire le `buffer_id` et `status: scheduled` dans `schedule.json`.
 
 ### 3. Fabriquer les stories quand le stock s'épuise
+- **Remplacé jusqu'au 31/12/2026 par la boucle des stories validées** (voir « Rythme et visuels »). Ce qui suit ne s'applique qu'après le 31/12, si Goulwen ne donne pas d'autre consigne.
 - Les stories des jours 1 à 7 sont prêtes (`stories_v2/`, vidéos de 6 s). À partir du jour 8, s'il reste moins de 2 jours de stories programmables, en fabriquer 3 par jour à partir des images du dépôt (`posts/`, `stories/`), au format 1080 × 1920 : image plein cadre assombrie en bas, logo TERMINUS sur sa plaque en haut, une phrase courte en capitales Barlow Condensed (polices dans `ops/fonts/`), texte entre y = 1300 et y = 1600. Le script `ops/make_stories_v2.py` et sa bibliothèque `ops/tfx.py` produisent exactement ce style.
 - Les phrases : en anglais, courtes, sans tiret long, sans spoiler (ni sphère, ni cratère, ni planète, ni fin de l'épisode), en lien avec la publication du jour.
 - Les enregistrer dans `stories/day_NN/`, les ajouter à `schedule.json`, committer et pousser avant de les programmer.
