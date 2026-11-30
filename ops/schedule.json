@@ -269,8 +269,8 @@
     "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/posts_v3/04_carousel_meet_the_characters/slide_6.jpg"
    ],
    "caption": "Six names you'll need to remember.\n\nJONA, 10. His mother vanished two years ago today.\nMASAKI. The most dangerous prisoner on Yonaguni. Scheduled for deletion.\nEVE. She found the solution. Then she disappeared.\nJEFF. A father who never stopped looking.\nTHE TRIUMVIRATE. They decide who gets erased.\nBLIND SPOT. Independent investigations, uncovered truths.\n\nWho do you trust? Tell us in the comments.\n\n#terminus #characterdesign #animatedseries #scifi #animation",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0d889acdce11e789ec8452",
+   "status": "scheduled",
    "register": null,
    "alts": [
     "TERMINUS character card: Jona, 10, a blond boy in a striped shirt on a ferry. His mother vanished two years ago today.",
@@ -338,9 +338,10 @@
    ],
    "alt": "TERMINUS reel: Two years of silence.",
    "caption": "Two years of silence.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-   "status": "todo",
+   "status": "scheduled",
    "media_type": "video",
-   "register": "B"
+   "register": "B",
+   "buffer_id": "6b0d889bf36df5fff1d57f48"
   },
   {
    "id": "story_loop_1203",
@@ -352,8 +353,8 @@
    ],
    "alt": "TERMINUS story: The satellite is aligned. / On one man",
    "caption": "",
-   "buffer_id": null,
-   "status": "todo",
+   "buffer_id": "6b0d889ccdce11e789ec84e1",
+   "status": "scheduled",
    "media_type": "video",
    "register": null,
    "loop": 1
