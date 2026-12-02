@@ -203,7 +203,7 @@
       ],
       "alt": "TERMINUS reel: Where do the vanished go?",
       "caption": "Where do the vanished go?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "sent",
       "media_type": "video",
       "register": "A",
       "buffer_id": "6b0d3d7ae88bd9210b3afcc7"
@@ -235,7 +235,7 @@
       "alt": "TERMINUS story: Two years of silence.",
       "caption": "",
       "buffer_id": "6b0beba026fc92a50f116c13",
-      "status": "scheduled",
+      "status": "sent",
       "media_type": "video",
       "register": "B"
     },
@@ -415,9 +415,10 @@
       ],
       "alt": "TERMINUS reel: Not dead. Not here. Erased.",
       "caption": "Not dead. Not here. Erased.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "todo",
+      "status": "scheduled",
       "media_type": "video",
-      "register": "A"
+      "register": "A",
+      "buffer_id": "6b0fe0366a53afa0e2e31cdc"
     },
     {
       "id": "story_loop_1205",
@@ -429,8 +430,8 @@
       ],
       "alt": "TERMINUS story: Some distances were never meant to be crossed. / Coming soon",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b0fe0360ce02d2e29656c0d",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
