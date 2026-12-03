@@ -271,7 +271,7 @@
       ],
       "caption": "Six names you'll need to remember.\n\nJONA, 10. His mother vanished two years ago today.\nMASAKI. The most dangerous prisoner on Yonaguni. Scheduled for deletion.\nEVE. She found the solution. Then she disappeared.\nJEFF. A father who never stopped looking.\nTHE TRIUMVIRATE. They decide who gets erased.\nBLIND SPOT. Independent investigations, uncovered truths.\n\nWho do you trust? Tell us in the comments.\n\n#terminus #characterdesign #animatedseries #scifi #animation",
       "buffer_id": "6b0d889acdce11e789ec8452",
-      "status": "scheduled",
+      "status": "failed",
       "register": null,
       "alts": [
         "TERMINUS character card: Jona, 10, a blond boy in a striped shirt on a ferry. His mother vanished two years ago today.",
@@ -280,7 +280,8 @@
         "TERMINUS character card: Jeff, a smiling blond bearded father. A father who never stopped looking.",
         "TERMINUS character card: the Triumvirate, a stern bearded man in a dark uniform in a control room. They decide who gets erased.",
         "TERMINUS character card: Blind Spot, a team of four investigators in an office. Independent investigations, uncovered truths."
-      ]
+      ],
+      "error": "2026-12-02: Buffer has lost authorization to post on your behalf (canal Instagram à reconnecter)"
     },
     {
       "id": "story_d05_2",
@@ -293,9 +294,10 @@
       "alt": "TERMINUS story: The chamber is ready. / Today is a great day",
       "caption": "",
       "buffer_id": "6b0d3d7ae88bd9210b3afd2f",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
-      "register": null
+      "register": null,
+      "error": "2026-12-02: Buffer has lost authorization to post on your behalf (canal Instagram à reconnecter)"
     },
     {
       "id": "story_d05_3",
@@ -445,8 +447,8 @@
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_06_TEASER_BOND_9x16_v02.mp4"
       ],
       "caption": "How far would you go for someone you love?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1131c7c7b724c1566ef38a",
+      "status": "scheduled",
       "register": null
     },
     {
@@ -459,8 +461,8 @@
       ],
       "alt": "TERMINUS story: Blind Spot. / Independent investigations",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1131c80490384cf8035243",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
