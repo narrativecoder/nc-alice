@@ -341,10 +341,11 @@
       ],
       "alt": "TERMINUS reel: Two years of silence.",
       "caption": "Two years of silence.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "B",
-      "buffer_id": "6b0d889bf36df5fff1d57f48"
+      "buffer_id": "6b0d889bf36df5fff1d57f48",
+      "error": "2026-12-03: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 4/12)"
     },
     {
       "id": "story_loop_1203",
@@ -357,10 +358,11 @@
       "alt": "TERMINUS story: The satellite is aligned. / On one man",
       "caption": "",
       "buffer_id": "6b0d889ccdce11e789ec84e1",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-03: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 4/12)"
     },
     {
       "id": "story_d06_3",
@@ -477,9 +479,10 @@
       ],
       "alt": "TERMINUS reel: Some distances were never meant to be crossed.",
       "caption": "Some distances were never meant to be crossed.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "todo",
+      "status": "scheduled",
       "media_type": "video",
-      "register": "B"
+      "register": "B",
+      "buffer_id": "6b1283281f7dc009b2e2deed"
     },
     {
       "id": "story_loop_1207",
@@ -491,8 +494,8 @@
       ],
       "alt": "TERMINUS story: The key was beneath the surface. / What did she hear?",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1283284176f049f219b7fd",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
