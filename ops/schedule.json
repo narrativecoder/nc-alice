@@ -390,7 +390,7 @@
       ],
       "caption": "\"The spider does nothing but wait.\"\n\nThey gave Masaki years to watch them. Every guard, every door, every flicker of the lights.\nThat was their mistake.\n\n#terminus #villain #antihero #animation #scifi #animatedseries",
       "buffer_id": "6b0e8ec30575db5db3161676",
-      "status": "scheduled",
+      "status": "failed",
       "register": null
     },
     {
@@ -404,7 +404,7 @@
       "alt": "TERMINUS story: Today, he followed a seagull. / Terminus · Episode 1",
       "caption": "",
       "buffer_id": "6b0e8ec3f9bc60f54285ecaf",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
       "loop": 1
@@ -504,18 +504,18 @@
       "id": "reel_v3_R01",
       "kind": "reel",
       "date": "2026-12-08",
-      "time": "12:30",
+      "time": "18:00",
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/ab/TERMINUS_A4_HE_WAS_NEVER_GOING_TO_STAY_9x16_v01.mp4"
       ],
       "alt": "Fast cuts of a prison fight: cuffs, a fist, a guard knocked back, a scarred face. The TERMINUS logo appears in a violet beam.",
       "caption": "Handcuffs don't hold a man who has someone waiting at home.\n\nTERMINUS · Episode 1 · coming soon\nDirected by NUKEBOX · produced by Narrative Coders\n\n#terminus #animatedseries #aifilm #animation #scifi",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b13d4b5440ea314297a8df8",
+      "status": "scheduled",
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode"
+      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode ; 5/12 : passé de 12 h 30 à 18 h car le carrousel 07 est en attente"
     },
     {
       "id": "post07_carousel_world",
@@ -533,7 +533,8 @@
       "caption": "A tiny island off Yonaguni. A quiet house, a koi pond, a door nobody opens.\nEvery morning, a ferry to the big island and its market.\nAnd somewhere on Yonaguni, a prison.\n\nSwipe through the world of TERMINUS.\n\n#terminus #backgroundart #yonaguni #animation #worldbuilding #scifi",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "5/12 : diapo 4 (THE DOOR) coupe le visage de Jona au bord gauche ; diapo 3 titrée THE POND montre des cadres photo, pas l'étang ; diapos 1 et 2 sur la même image. À valider ou refaire par Goulwen."
     },
     {
       "id": "story_loop_1208",
@@ -545,8 +546,8 @@
       ],
       "alt": "TERMINUS story: Two years ago, she vanished. / No one knows where",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b13d4b6a9e9f3efc01bd0fb",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
