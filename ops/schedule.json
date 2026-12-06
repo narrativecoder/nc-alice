@@ -419,10 +419,11 @@
       ],
       "alt": "TERMINUS reel: Not dead. Not here. Erased.",
       "caption": "Not dead. Not here. Erased.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "A",
-      "buffer_id": "6b0fe0366a53afa0e2e31cdc"
+      "buffer_id": "6b0fe0366a53afa0e2e31cdc",
+      "error": "2026-12-05: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 6/12)"
     },
     {
       "id": "story_loop_1205",
@@ -435,10 +436,11 @@
       "alt": "TERMINUS story: Some distances were never meant to be crossed. / Coming soon",
       "caption": "",
       "buffer_id": "6b0fe0360ce02d2e29656c0d",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-05: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 6/12)"
     },
     {
       "id": "post06_teaser_bond",
@@ -562,9 +564,10 @@
       ],
       "alt": "TERMINUS reel: Every line has a last stop.",
       "caption": "Every line has a last stop.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "todo",
+      "status": "scheduled",
       "media_type": "video",
-      "register": "A"
+      "register": "A",
+      "buffer_id": "6b15260ab4760ec00e62cd5f"
     },
     {
       "id": "story_loop_1209",
@@ -576,8 +579,8 @@
       ],
       "alt": "TERMINUS story: Home. / A tiny island off Yonaguni",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b15260a1835e1e9e9330eb3",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
