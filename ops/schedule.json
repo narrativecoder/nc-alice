@@ -391,7 +391,8 @@
       "caption": "\"The spider does nothing but wait.\"\n\nThey gave Masaki years to watch them. Every guard, every door, every flicker of the lights.\nThat was their mistake.\n\n#terminus #villain #antihero #animation #scifi #animatedseries",
       "buffer_id": "6b0e8ec30575db5db3161676",
       "status": "failed",
-      "register": null
+      "register": null,
+      "error": "2026-12-04: Buffer has lost authorization to post on your behalf (canal Instagram à reconnecter)"
     },
     {
       "id": "story_loop_1204",
@@ -407,7 +408,8 @@
       "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-04: Buffer has lost authorization to post on your behalf (canal Instagram à reconnecter)"
     },
     {
       "id": "ab_reel_A2",
@@ -452,8 +454,9 @@
       ],
       "caption": "How far would you go for someone you love?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation",
       "buffer_id": "6b1131c7c7b724c1566ef38a",
-      "status": "scheduled",
-      "register": null
+      "status": "failed",
+      "register": null,
+      "error": "2026-12-06: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 7/12)"
     },
     {
       "id": "story_loop_1206",
@@ -466,10 +469,11 @@
       "alt": "TERMINUS story: Blind Spot. / Independent investigations",
       "caption": "",
       "buffer_id": "6b1131c80490384cf8035243",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-06: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 7/12)"
     },
     {
       "id": "ab_reel_B2",
@@ -594,8 +598,8 @@
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v2/REEL_08_CLEAR_THE_DECKS_9x16_v02.mp4"
       ],
       "caption": "\"It's time to clear the decks.\"\n\nThey have a chamber. They have a satellite. They have a name on the list.\n\n#terminus #scifi #animatedseries #animation #conspiracy",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1677aa6f5b46a2efe31201",
+      "status": "scheduled",
       "register": null
     },
     {
@@ -608,8 +612,8 @@
       ],
       "alt": "TERMINUS story: Two years of silence. / A quiet house, an empty chair",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1677abe5ee3b23118fa967",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
