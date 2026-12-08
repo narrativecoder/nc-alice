@@ -485,10 +485,11 @@
       ],
       "alt": "TERMINUS reel: Some distances were never meant to be crossed.",
       "caption": "Some distances were never meant to be crossed.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "B",
-      "buffer_id": "6b1283281f7dc009b2e2deed"
+      "buffer_id": "6b1283281f7dc009b2e2deed",
+      "error": "2026-12-07: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 8/12)"
     },
     {
       "id": "story_loop_1207",
@@ -501,10 +502,11 @@
       "alt": "TERMINUS story: The key was beneath the surface. / What did she hear?",
       "caption": "",
       "buffer_id": "6b1283284176f049f219b7fd",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-07: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 8/12)"
     },
     {
       "id": "reel_v3_R01",
@@ -628,9 +630,10 @@
       ],
       "alt": "TERMINUS reel: She found the solution. Then she disappeared.",
       "caption": "She found the solution. Then she disappeared.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "todo",
+      "status": "scheduled",
       "media_type": "video",
-      "register": "B"
+      "register": "B",
+      "buffer_id": "6b17c916413a550e6a1cc9fd"
     },
     {
       "id": "story_loop_1211",
@@ -642,8 +645,8 @@
       ],
       "alt": "TERMINUS story: Some doors stay closed. / What is behind it?",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b17c917413a550e6a1cca5a",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
