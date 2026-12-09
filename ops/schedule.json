@@ -519,11 +519,12 @@
       "alt": "Fast cuts of a prison fight: cuffs, a fist, a guard knocked back, a scarred face. The TERMINUS logo appears in a violet beam.",
       "caption": "Handcuffs don't hold a man who has someone waiting at home.\n\nTERMINUS · Episode 1 · coming soon\nDirected by NUKEBOX · produced by Narrative Coders\n\n#terminus #animatedseries #aifilm #animation #scifi",
       "buffer_id": "6b13d4b5440ea314297a8df8",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode ; 5/12 : passé de 12 h 30 à 18 h car le carrousel 07 est en attente"
+      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode ; 5/12 : passé de 12 h 30 à 18 h car le carrousel 07 est en attente",
+      "error": "2026-12-08: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 9/12)"
     },
     {
       "id": "post07_carousel_world",
@@ -555,10 +556,11 @@
       "alt": "TERMINUS story: Two years ago, she vanished. / No one knows where",
       "caption": "",
       "buffer_id": "6b13d4b6a9e9f3efc01bd0fb",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-08: Buffer has lost authorization to post on your behalf (canal Instagram toujours déconnecté le 9/12)"
     },
     {
       "id": "ab_reel_A3",
@@ -630,10 +632,12 @@
       ],
       "alt": "TERMINUS reel: She found the solution. Then she disappeared.",
       "caption": "She found the solution. Then she disappeared.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "todo",
       "media_type": "video",
       "register": "B",
-      "buffer_id": "6b17c916413a550e6a1cc9fd"
+      "buffer_id": "6b17c916413a550e6a1cc9fd",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider. Repassé en brouillon dans Buffer le 9/12 (id conservé, rien supprimé).",
+      "buffer_status": "draft"
     },
     {
       "id": "story_loop_1211",
@@ -665,7 +669,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "post09_poster_split_face",
@@ -678,7 +683,8 @@
       "caption": "One of them has killed hundreds. The other one is 10.\nThey are about to need each other.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #characterdesign",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "9/12 : affiche Masaki et Jona côte à côte, légende « They are about to need each other » : risque de divulgâcher leur lien (les stories avec Masaki et Jona ensemble ont été écartées). À valider par Goulwen."
     },
     {
       "id": "story_loop_1212",
@@ -690,8 +696,8 @@
       ],
       "alt": "TERMINUS story: The chamber is ready. / Today is a great day",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b191acc3df816a45e52c682",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 1
@@ -743,7 +749,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "post10_carousel_pick_poster",
@@ -824,7 +831,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "post11_carousel_how_its_made",
@@ -946,7 +954,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1219",
@@ -1010,7 +1019,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1221",
@@ -1074,7 +1084,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1223",
@@ -1138,7 +1149,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1225",
@@ -1202,7 +1214,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1227",
@@ -1266,7 +1279,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1229",
@@ -1330,7 +1344,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "B",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "9/12 : la pièce se termine sur une affiche où Masaki et Jona sont ensemble (règle « jamais Masaki et Jona ensemble dans une vidéo »). À arbitrer par Goulwen : changer l'affiche de fin ou valider."
     },
     {
       "id": "story_loop_1231",
