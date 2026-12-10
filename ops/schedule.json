@@ -572,10 +572,11 @@
       ],
       "alt": "TERMINUS reel: Every line has a last stop.",
       "caption": "Every line has a last stop.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "A",
-      "buffer_id": "6b15260ab4760ec00e62cd5f"
+      "buffer_id": "6b15260ab4760ec00e62cd5f",
+      "error": "2026-12-09 : Buffer has lost authorization to post on your behalf (canal déconnecté)"
     },
     {
       "id": "story_loop_1209",
@@ -588,10 +589,11 @@
       "alt": "TERMINUS story: Home. / A tiny island off Yonaguni",
       "caption": "",
       "buffer_id": "6b15260a1835e1e9e9330eb3",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-09 : Buffer has lost authorization to post on your behalf (canal déconnecté)"
     },
     {
       "id": "post08_reel_clear_the_decks",
@@ -717,7 +719,8 @@
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode"
+      "note": "30/11 : remplace la pièce v3 faite sur images fixes par un glimpse tiré de l'épisode",
+      "hold": "10/12 : le carton de fin (logo TERMINUS + 'Episode 1 · coming soon') est posé sur un gros plan flouté du visage de Jona ; règle 'logo jamais sur un visage'. À valider ou refaire la fin par Goulwen."
     },
     {
       "id": "story_loop_1213",
