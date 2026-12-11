@@ -605,8 +605,9 @@
       ],
       "caption": "\"It's time to clear the decks.\"\n\nThey have a chamber. They have a satellite. They have a name on the list.\n\n#terminus #scifi #animatedseries #animation #conspiracy",
       "buffer_id": "6b1677aa6f5b46a2efe31201",
-      "status": "scheduled",
-      "register": null
+      "status": "failed",
+      "register": null,
+      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 11/12)"
     },
     {
       "id": "story_loop_1210",
@@ -619,10 +620,11 @@
       "alt": "TERMINUS story: Two years of silence. / A quiet house, an empty chair",
       "caption": "",
       "buffer_id": "6b1677abe5ee3b23118fa967",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 11/12)"
     },
     {
       "id": "ab_reel_B3",
@@ -770,7 +772,8 @@
       "caption": "We can't agree on the poster. So you decide.\n\n1, 2, 3, 4 or 5? Comment your number.\n\n#terminus #posterdesign #keyart #animation #scifi",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "11/12 : les 5 affiches montrent Masaki et Jona ensemble (comme l'affiche 09 mise en attente le 9/12) et la diapo 3 montre une planète. Rien de tel dans une vidéo, mais même risque de divulgâcher leur lien. À valider par Goulwen."
     },
     {
       "id": "story_loop_1214",
@@ -782,8 +785,8 @@
       ],
       "alt": "TERMINUS story: Today, he followed a seagull. / Terminus · Episode 1",
       "caption": "",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1bbe8860700427ded393d3",
+      "status": "scheduled",
       "media_type": "video",
       "register": null,
       "loop": 2
