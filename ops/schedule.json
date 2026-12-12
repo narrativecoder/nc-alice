@@ -607,7 +607,7 @@
       "buffer_id": "6b1677aa6f5b46a2efe31201",
       "status": "failed",
       "register": null,
-      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 11/12)"
+      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 12/12)"
     },
     {
       "id": "story_loop_1210",
@@ -624,7 +624,7 @@
       "media_type": "video",
       "register": null,
       "loop": 1,
-      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 11/12)"
+      "error": "2026-12-10: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 12/12)"
     },
     {
       "id": "ab_reel_B3",
@@ -654,10 +654,11 @@
       "alt": "TERMINUS story: Some doors stay closed. / What is behind it?",
       "caption": "",
       "buffer_id": "6b17c917413a550e6a1cca5a",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-11: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 12/12)"
     },
     {
       "id": "reel_v3_R02",
@@ -732,13 +733,14 @@
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v3/day_06/story_3.mp4"
       ],
-      "alt": "TERMINUS story: The satellite is aligned. / On one man",
+      "alt": "TERMINUS story: Stay here. I'll be right back. / One morning at the market",
       "caption": "",
       "buffer_id": null,
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Jona seul en gros plan, texte sous le menton, un adulte coupé en bord gauche (visage hors champ). Toujours en attente de décision."
     },
     {
       "id": "reel_v3_R04",
@@ -801,11 +803,12 @@
       ],
       "alt": "TERMINUS reel: Someone is always watching.",
       "caption": "Someone is always watching.\n\nThe Triumvirate sees every door, every guard, every name.\n\nWho watches the watchers?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
-      "buffer_id": null,
-      "status": "todo",
+      "buffer_id": "6b1d0fe6bc9ba00e3258bbba",
+      "status": "scheduled",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "12/12 : planche contact vérifiée (salle de contrôle du Triumvirat, aucun visage coupé, aucun texte sur un visage, carton de fin par faisceau violet sur fond sombre)"
     },
     {
       "id": "story_loop_1215",
@@ -821,7 +824,8 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "hold": "12/12 : la story montre Masaki et Jona ensemble en bas de l'image (règle « jamais Masaki et Jona ensemble dans une vidéo »), le titre passe tout près de leurs visages, l'œil contient une galaxie et des planètes, et la première image affiche « TO BECROSSED » (coquille de transition). À valider ou refaire par Goulwen ; à retirer de la boucle sinon."
     },
     {
       "id": "reel_v3_R06",
@@ -870,7 +874,8 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "note": "12/12 : à revoir avant programmation (le 13/12) : sur l'image Blind Spot, le visage de l'enquêteur blond à gauche est coupé par le bord du cadre (règle « un visage n'est jamais coupé »)."
     },
     {
       "id": "reel_v3_R07",
@@ -925,13 +930,14 @@
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v3/day_05/story_1.mp4"
       ],
-      "alt": "TERMINUS story: Two years ago, she vanished. / No one knows where",
+      "alt": "TERMINUS story: They decide who gets erased. / The Triumvirate",
       "caption": "",
       "buffer_id": null,
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer."
     },
     {
       "id": "post12b_key_art",
