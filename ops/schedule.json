@@ -702,10 +702,11 @@
       "alt": "TERMINUS story: The chamber is ready. / Today is a great day",
       "caption": "",
       "buffer_id": "6b191acc3df816a45e52c682",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 1
+      "loop": 1,
+      "error": "2026-12-12: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 13/12)"
     },
     {
       "id": "reel_v3_R03",
@@ -858,7 +859,8 @@
       "caption": "How do you make an animated series with a team you can count on one hand?\n\nCharacter sheet, green screen, composite, final shot.\nTERMINUS is directed by NUKEBOX and produced by Narrative Coders with an AI-native pipeline, shot by shot.\n\nQuestions about the process? Ask below, we answer everything.\n\n#terminus #aianimation #aifilmmaking #behindthescenes #animation #indieanimation",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "13/12 : diapo 4, la plaque du logo TERMINUS est posée sur le front et les cheveux du personnage en uniforme, et le haut de sa tête est coupé par le cadre (règles « le logo n'est jamais posé sur un personnage » et « un visage n'est jamais coupé »). Diapos 1 à 3 conformes. À valider par Goulwen ou refaire la diapo 4 (logo plus haut, image en bande sur fond flou)."
     },
     {
       "id": "story_loop_1216",
@@ -875,7 +877,8 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : à revoir avant programmation (le 13/12) : sur l'image Blind Spot, le visage de l'enquêteur blond à gauche est coupé par le bord du cadre (règle « un visage n'est jamais coupé »)."
+      "note": "12/12 : à revoir avant programmation (le 13/12) : sur l'image Blind Spot, le visage de l'enquêteur blond à gauche est coupé par le bord du cadre (règle « un visage n'est jamais coupé »).",
+      "hold": "13/12 : non programmée faute de décision (visage de l'enquêteur blond coupé par le bord gauche du cadre). À valider ou refaire par Goulwen."
     },
     {
       "id": "reel_v3_R07",
