@@ -741,7 +741,8 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Jona seul en gros plan, texte sous le menton, un adulte coupé en bord gauche (visage hors champ). Toujours en attente de décision."
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Jona seul en gros plan, texte sous le menton, un adulte coupé en bord gauche (visage hors champ). Toujours en attente de décision.",
+      "hold": "14/12 : date passée sans décision (voir note du 12/12) ; non décalée, attend la validation de Goulwen."
     },
     {
       "id": "reel_v3_R04",
@@ -894,7 +895,9 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté."
     },
     {
       "id": "story_loop_1217",
@@ -910,7 +913,9 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "checked": "14/12 : story de la boucle validée, conforme (silhouettes de dos, logo sur plaque version v2 validée, piste audio présente).",
+      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
     },
     {
       "id": "post12_teaser_impossible",
