@@ -790,7 +790,7 @@
       "alt": "TERMINUS story: Today, he followed a seagull. / Terminus · Episode 1",
       "caption": "",
       "buffer_id": "6b1bbe8860700427ded393d3",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": null,
       "loop": 2
@@ -897,7 +897,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
-      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté."
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "story_loop_1217",
@@ -915,7 +915,7 @@
       "register": null,
       "loop": 2,
       "checked": "14/12 : story de la boucle validée, conforme (silhouettes de dos, logo sur plaque version v2 validée, piste audio présente).",
-      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
+      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "post12_teaser_impossible",
@@ -928,7 +928,8 @@
       "caption": "The impossible is just the beginning.\n\nTERMINUS, Episode 1. Follow @terminus.nc and turn on notifications.\n\n#terminus #animatedseries #scifi #animation #originalseries",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "15/12 : vers la fin (env. 16 à 17 s), les visages de Masaki et du gardien sont plus larges que le cadre et coupés sur les bords (règle « un visage n'est jamais coupé » : bande centrée sur fond flou). Le reste est conforme. À valider ou refaire par Goulwen."
     },
     {
       "id": "story_loop_1218",
@@ -945,7 +946,7 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer."
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer)."
     },
     {
       "id": "post12b_key_art",
@@ -958,7 +959,8 @@
       "caption": "A boy. A condemned man. And a door that should never have opened.\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation",
       "buffer_id": null,
       "status": "todo",
-      "register": null
+      "register": null,
+      "hold": "15/12 : affiche montrant Masaki et Jona ensemble, une planète et la capsule avec son siège ; même risque de divulgâcher que les affiches 09 et 10. À valider par Goulwen."
     },
     {
       "id": "reel_v3_R08",
@@ -1186,7 +1188,8 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 3
+      "loop": 3,
+      "hold": "15/12 : même fichier que la story du 15/12, en attente (Masaki et Jona ensemble, coquille de transition). À valider ou remplacer par Goulwen."
     },
     {
       "id": "reel_v3_R15",
@@ -1218,7 +1221,8 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 3
+      "loop": 3,
+      "hold": "15/12 : même fichier que la story du 16/12, en attente (visage coupé au bord gauche). À valider ou remplacer par Goulwen."
     },
     {
       "id": "reel_v3_R16",
