@@ -793,7 +793,8 @@
       "status": "failed",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "error": "2026-12-14: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 15/12)"
     },
     {
       "id": "reel_v3_R05",
@@ -806,11 +807,12 @@
       "alt": "TERMINUS reel: Someone is always watching.",
       "caption": "Someone is always watching.\n\nThe Triumvirate sees every door, every guard, every name.\n\nWho watches the watchers?\n\nTERMINUS. Episode 1, coming soon.\n\n#terminus #animatedseries #scifi #animation #originalseries",
       "buffer_id": "6b1d0fe6bc9ba00e3258bbba",
-      "status": "scheduled",
+      "status": "failed",
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "checked": "12/12 : planche contact vérifiée (salle de contrôle du Triumvirat, aucun visage coupé, aucun texte sur un visage, carton de fin par faisceau violet sur fond sombre)"
+      "checked": "12/12 : planche contact vérifiée (salle de contrôle du Triumvirat, aucun visage coupé, aucun texte sur un visage, carton de fin par faisceau violet sur fond sombre)",
+      "error": "2026-12-15: Buffer has lost authorization to post on your behalf (canal toujours déconnecté le 16/12)"
     },
     {
       "id": "story_loop_1215",
@@ -897,7 +899,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
-      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "story_loop_1217",
@@ -915,7 +917,7 @@
       "register": null,
       "loop": 2,
       "checked": "14/12 : story de la boucle validée, conforme (silhouettes de dos, logo sur plaque version v2 validée, piste audio présente).",
-      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
+      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "post12_teaser_impossible",
@@ -946,7 +948,7 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer)."
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer). | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "post12b_key_art",
@@ -993,7 +995,9 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "checked": "16/12 : story de la boucle validée, conforme (maison, aucun personnage, logo sur plaque version v2 validée, piste audio présente).",
+      "note": "16/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
     },
     {
       "id": "reel_v3_R09",
@@ -1009,7 +1013,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "16/12 : planche contact vérifiée (chambre avec siège, Triumvirat ; texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). La machine est montrée mais pas expliquée. À programmer le 17/12 si le connecteur le permet."
     },
     {
       "id": "story_loop_1220",
