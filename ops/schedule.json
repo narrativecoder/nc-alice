@@ -899,7 +899,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
-      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "story_loop_1217",
@@ -917,7 +917,7 @@
       "register": null,
       "loop": 2,
       "checked": "14/12 : story de la boucle validée, conforme (silhouettes de dos, logo sur plaque version v2 validée, piste audio présente).",
-      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
+      "note": "14/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "post12_teaser_impossible",
@@ -948,7 +948,7 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer). | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer). | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "post12b_key_art",
@@ -997,7 +997,7 @@
       "register": null,
       "loop": 2,
       "checked": "16/12 : story de la boucle validée, conforme (maison, aucun personnage, logo sur plaque version v2 validée, piste audio présente).",
-      "note": "16/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
+      "note": "16/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo."
     },
     {
       "id": "reel_v3_R09",
@@ -1014,7 +1014,8 @@
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "checked": "16/12 : planche contact vérifiée (chambre avec siège, Triumvirat ; texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). La machine est montrée mais pas expliquée. À programmer le 17/12 si le connecteur le permet."
+      "checked": "16/12 : planche contact vérifiée (chambre avec siège, Triumvirat ; texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). La machine est montrée mais pas expliquée. À programmer le 17/12 si le connecteur le permet.",
+      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
     },
     {
       "id": "story_loop_1220",
@@ -1030,7 +1031,9 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 2
+      "loop": 2,
+      "checked": "17/12 : story de la boucle validée, piste audio présente. Réserve : la plaque du logo (style v2) touche le sommet des cheveux d'Eve dans le cadre photo, visage dégagé.",
+      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
     },
     {
       "id": "reel_v3_R10",
@@ -1079,7 +1082,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "17/12 : planche contact vérifiée (équipe Blind Spot, Triumvirat ; texte sous les images, carton de fin par faisceau violet, piste audio présente). Détail : l'arrière de la tête de l'enquêteur de droite touche le bord de l'image. Prête à programmer."
     },
     {
       "id": "story_loop_1222",
@@ -1144,7 +1148,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "17/12 : la première ligne du titre passe sur le bas du visage de Masaki (menton et mâchoire, en gros plan de face et de profil), contraire à la règle « aucun texte ne passe sur un visage ». À valider par Goulwen ou refaire avec le titre plus bas."
     },
     {
       "id": "story_loop_1224",
@@ -1210,7 +1215,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "17/12 : planche contact (1 image par seconde) vérifiée : texte sous les images, aucun texte sur un visage, pas de Masaki avec Jona, carton de fin par faisceau violet. À programmer à sa date."
     },
     {
       "id": "story_loop_1226",
@@ -1276,7 +1282,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "checked": "17/12 : planche contact (1 image par seconde) vérifiée : texte sous les images, aucun texte sur un visage, pas de Masaki avec Jona, carton de fin par faisceau violet. À programmer à sa date."
     },
     {
       "id": "story_loop_1228",
@@ -1341,7 +1348,8 @@
       "status": "todo",
       "media_type": "video",
       "register": "A",
-      "source": "images fixes du dépôt (ops/make_reels_v3.py)"
+      "source": "images fixes du dépôt (ops/make_reels_v3.py)",
+      "hold": "17/12 : la première ligne du titre passe sur le bas du visage de Masaki (menton et mâchoire, en gros plan de face et de profil), contraire à la règle « aucun texte ne passe sur un visage ». À valider par Goulwen ou refaire avec le titre plus bas."
     },
     {
       "id": "story_loop_1230",
