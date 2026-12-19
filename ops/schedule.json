@@ -886,7 +886,7 @@
     {
       "id": "reel_v3_R07",
       "kind": "reel",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "time": "18:00",
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v3/TERMINUS_R07_A_9x16_v01.mp4"
@@ -899,7 +899,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
-      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : date du 17/12 passée sans publication ; décalé au 18/12 18 h (créneau libre, le Reel 12 étant en attente). Nouvel essai d'upload_asset (R09), même refus. Reste todo."
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : date du 17/12 passée sans publication ; décalé au 18/12 18 h (créneau libre, le Reel 12 étant en attente). Nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : canal Buffer toujours déconnecté et upload_asset toujours refusé. Décalé du 18/12 au 19/12 18:00 (R08 en attente, créneau libre). Reste todo."
     },
     {
       "id": "story_loop_1217",
@@ -948,7 +948,7 @@
       "media_type": "video",
       "register": null,
       "loop": 2,
-      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer). | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo."
+      "note": "12/12 : alt corrigé d'après les images (l'ancien alt venait de la v2). Contenu conforme à vérifier le 15/12 au moment de la programmer. | 15/12 : contrôlée. Texte et musique conformes, story dans la liste validée. Réserve : le logo passe sur le front flouté du fond (agrandissement du même visage), à confirmer par Goulwen. Non programmée (upload_asset refusé par le connecteur Buffer). | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : date passée, non programmée (canal déconnecté). Pas de décalage : une story par jour et tous les soirs suivants sont pris."
     },
     {
       "id": "post12b_key_art",
@@ -997,7 +997,7 @@
       "register": null,
       "loop": 2,
       "checked": "16/12 : story de la boucle validée, conforme (maison, aucun personnage, logo sur plaque version v2 validée, piste audio présente).",
-      "note": "16/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo."
+      "note": "16/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : programmation impossible (canal déconnecté, upload_asset refusé). Reste todo."
     },
     {
       "id": "reel_v3_R09",
@@ -1015,7 +1015,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "16/12 : planche contact vérifiée (chambre avec siège, Triumvirat ; texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). La machine est montrée mais pas expliquée. À programmer le 17/12 si le connecteur le permet.",
-      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo."
+      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : programmation impossible (canal déconnecté, upload_asset refusé). Reste todo."
     },
     {
       "id": "story_loop_1220",
@@ -1033,7 +1033,7 @@
       "register": null,
       "loop": 2,
       "checked": "17/12 : story de la boucle validée, piste audio présente. Réserve : la plaque du logo (style v2) touche le sommet des cheveux d'Eve dans le cadre photo, visage dégagé.",
-      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo."
+      "note": "17/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 18/12 : nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : programmation impossible (canal déconnecté, upload_asset refusé). Reste todo."
     },
     {
       "id": "reel_v3_R10",
@@ -1068,7 +1068,7 @@
       "register": null,
       "loop": 2,
       "checked": "18/12 : story de la boucle validée (« Some doors stay closed. »), piste audio présente, texte sous les images, logo v2 sur plaque en haut dans le décor. Réserve : Jona est coupé au bord gauche (cheveux et épaule, visage hors champ).",
-      "note": "18/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo."
+      "note": "18/12 : programmation impossible (upload_asset refusé par le connecteur Buffer). Reste todo. | 19/12 : programmation impossible (canal déconnecté, upload_asset refusé). Reste todo."
     },
     {
       "id": "reel_v3_R11",
