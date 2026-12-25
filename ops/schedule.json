@@ -886,7 +886,7 @@
     {
       "id": "reel_v3_R07",
       "kind": "reel",
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "time": "18:00",
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v3/TERMINUS_R07_A_9x16_v01.mp4"
@@ -899,7 +899,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "14/12 : planche contact vérifiée (Jona, Eve, Jeff, maison, carpes ; images en bande centrée sur fond flou, aucun visage coupé, texte sous les images, carton de fin par faisceau violet sur fond sombre, piste audio présente). Prête à programmer.",
-      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : date du 17/12 passée sans publication ; décalé au 18/12 18 h (créneau libre, le Reel 12 étant en attente). Nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : canal Buffer toujours déconnecté et upload_asset toujours refusé. Décalé du 18/12 au 19/12 18:00 (R08 en attente, créneau libre). Reste todo. | 20/12 : date du 19/12 passée sans publication via Buffer ; décalé au 21/12 18:00 (R10 en attente, créneau libre ; R09 garde le 20/12). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : date du 21/12 passée sans publication via Buffer ; décalé au 24/12 18:00 (R13 en attente, créneau libre ; R11 garde le 22/12, R09 le 23/12). Canal toujours déconnecté, upload_asset toujours refusé. Reste todo. | 23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo."
+      "note": "14/12 : programmation impossible, le connecteur Buffer exige désormais un upload_asset, refusé (« This connector requires additional permissions »). Reste todo, à programmer dès que le connecteur est reconnecté. | 15/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 16/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 17/12 : nouvel essai d'upload_asset (R07), même refus. Reste todo. | 18/12 : date du 17/12 passée sans publication ; décalé au 18/12 18 h (créneau libre, le Reel 12 étant en attente). Nouvel essai d'upload_asset (R09), même refus. Reste todo. | 19/12 : canal Buffer toujours déconnecté et upload_asset toujours refusé. Décalé du 18/12 au 19/12 18:00 (R08 en attente, créneau libre). Reste todo. | 20/12 : date du 19/12 passée sans publication via Buffer ; décalé au 21/12 18:00 (R10 en attente, créneau libre ; R09 garde le 20/12). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : date du 21/12 passée sans publication via Buffer ; décalé au 24/12 18:00 (R13 en attente, créneau libre ; R11 garde le 22/12, R09 le 23/12). Canal toujours déconnecté, upload_asset toujours refusé. Reste todo. | 23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 25/12 : date du 24/12 passée sans publication via Buffer ; décalé au 29/12 18:00 (R18 en attente, créneau libre ; R11 garde le 25/12, R15 le 26/12, R09 le 27/12, R17 le 28/12). Canal toujours déconnecté, upload_asset toujours refusé (essai avec R11). Reste todo."
     },
     {
       "id": "story_loop_1217",
@@ -1086,7 +1086,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "17/12 : planche contact vérifiée (équipe Blind Spot, Triumvirat ; texte sous les images, carton de fin par faisceau violet, piste audio présente). Détail : l'arrière de la tête de l'enquêteur de droite touche le bord de l'image. Prête à programmer.",
-      "note": "20/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : date du 22/12 passée sans publication via Buffer. Décalé au 25/12 à 18 h (créneau libre, R14 en attente). | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo."
+      "note": "20/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : date du 22/12 passée sans publication via Buffer. Décalé au 25/12 à 18 h (créneau libre, R14 en attente). | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
     },
     {
       "id": "story_loop_1222",
@@ -1137,7 +1137,7 @@
       "media_type": "video",
       "register": null,
       "loop": 3,
-      "note": "21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : date du 23/12 passée sans publication via Buffer ; décalée au 25/12 19:00 (story_loop_1225 en attente, créneau libre ; le 24/12 est occupé par story_loop_1224). Reste todo."
+      "note": "21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : date du 23/12 passée sans publication via Buffer ; décalée au 25/12 19:00 (story_loop_1225 en attente, créneau libre ; le 24/12 est occupé par story_loop_1224). Reste todo. | 25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
     },
     {
       "id": "reel_v3_R13",
@@ -1171,7 +1171,7 @@
       "media_type": "video",
       "register": null,
       "loop": 3,
-      "note": "23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Fichier écarté le 2/12 (logo sur un visage) : à remplacer, proposition stories_v3/day_07/story_1. Reste todo."
+      "note": "23/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Fichier écarté le 2/12 (logo sur un visage) : à remplacer, proposition stories_v3/day_07/story_1. Reste todo. | 25/12 : date passée sans publication via Buffer. Non décalée : fichier écarté (logo sur un visage), et les soirs suivants sont pris ou en attente."
     },
     {
       "id": "reel_v3_R14",
@@ -1222,7 +1222,8 @@
       "media_type": "video",
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
-      "checked": "17/12 : planche contact (1 image par seconde) vérifiée : texte sous les images, aucun texte sur un visage, pas de Masaki avec Jona, carton de fin par faisceau violet. À programmer à sa date."
+      "checked": "17/12 : planche contact (1 image par seconde) vérifiée : texte sous les images, aucun texte sur un visage, pas de Masaki avec Jona, carton de fin par faisceau violet. À programmer à sa date.",
+      "note": "25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
     },
     {
       "id": "story_loop_1226",
@@ -1272,7 +1273,8 @@
       "status": "todo",
       "media_type": "video",
       "register": null,
-      "loop": 3
+      "loop": 3,
+      "note": "25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
     },
     {
       "id": "reel_v3_R17",
