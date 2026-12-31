@@ -1073,7 +1073,7 @@
     {
       "id": "reel_v3_R11",
       "kind": "reel",
-      "date": "2026-12-30",
+      "date": "2027-01-04",
       "time": "18:00",
       "media": [
         "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/reels_v3/TERMINUS_R11_A_9x16_v01.mp4"
@@ -1086,7 +1086,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "17/12 : planche contact vérifiée (équipe Blind Spot, Triumvirat ; texte sous les images, carton de fin par faisceau violet, piste audio présente). Détail : l'arrière de la tête de l'enquêteur de droite touche le bord de l'image. Prête à programmer.",
-      "note": "20/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : date du 22/12 passée sans publication via Buffer. Décalé au 25/12 à 18 h (créneau libre, R14 en attente). | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 26/12 : date du 25/12 passée sans publication via Buffer ; décalé au 30/12 18:00 (R19 en attente, créneau libre ; R15 garde le 26/12, R09 le 27/12, R17 le 28/12, R07 le 29/12). Canal toujours déconnecté, upload_asset toujours refusé (essai avec R15). Reste todo. | 30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
+      "note": "20/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 21/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R07). Reste todo. | 22/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 23/12 : date du 22/12 passée sans publication via Buffer. Décalé au 25/12 à 18 h (créneau libre, R14 en attente). | 24/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé). Reste todo. | 25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 26/12 : date du 25/12 passée sans publication via Buffer ; décalé au 30/12 18:00 (R19 en attente, créneau libre ; R15 garde le 26/12, R09 le 27/12, R17 le 28/12, R07 le 29/12). Canal toujours déconnecté, upload_asset toujours refusé (essai avec R15). Reste todo. | 30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. 31/12 : non parti via Buffer le 30/12 (canal déconnecté) ; décalé au 04/01/2027 18:00 (31/12 au 03/01 pris par R15, R09, R17, R07)."
     },
     {
       "id": "story_loop_1222",
@@ -1223,7 +1223,7 @@
       "register": "A",
       "source": "images fixes du dépôt (ops/make_reels_v3.py)",
       "checked": "17/12 : planche contact (1 image par seconde) vérifiée : texte sous les images, aucun texte sur un visage, pas de Masaki avec Jona, carton de fin par faisceau violet. À programmer à sa date.",
-      "note": "25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 26/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R15). Reste todo. | 27/12 : date du 26/12 passée sans publication via Buffer ; décalé au 31/12 18:00 (R20 en attente, créneau libre ; R09 garde le 27/12, R17 le 28/12, R07 le 29/12, R11 le 30/12). 27/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
+      "note": "25/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. | 26/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R15). Reste todo. | 27/12 : date du 26/12 passée sans publication via Buffer ; décalé au 31/12 18:00 (R20 en attente, créneau libre ; R09 garde le 27/12, R17 le 28/12, R07 le 29/12, R11 le 30/12). 27/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R09). Reste todo. | 30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. 31/12 : programmation impossible (upload_asset refusé, essai avec R15). Reste todo."
     },
     {
       "id": "story_loop_1226",
@@ -1374,11 +1374,11 @@
       "alt": "TERMINUS story: Two years of silence. / A quiet house, an empty chair",
       "caption": "",
       "buffer_id": null,
-      "status": "todo",
+      "status": "skipped",
       "media_type": "video",
       "register": null,
       "loop": 3,
-      "note": "30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
+      "note": "30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. 31/12 : non partie via Buffer le 30/12 ; soirs du 31/12 au 02/01 pris, passée en skipped, reviendra dans la boucle."
     },
     {
       "id": "reel_v3_R20",
@@ -1412,7 +1412,7 @@
       "media_type": "video",
       "register": null,
       "loop": 3,
-      "note": "30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
+      "note": "30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo. 31/12 : programmation impossible. Reste todo."
     },
     {
       "id": "story_loop_0101",
@@ -1430,6 +1430,23 @@
       "register": null,
       "loop": 3,
       "note": "30/12 : boucle prolongée après le 31/12 selon le runbook (même ordre : après day_04/story_3 vient stories_v3/day_05/story_2). 30/12 : programmation impossible (canal Buffer déconnecté, upload_asset refusé, essai avec R11). Reste todo."
+    },
+    {
+      "id": "story_loop_0102",
+      "kind": "story",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "media": [
+        "https://raw.githubusercontent.com/narrativecoder/nc-alice/main/stories_v3/day_05/story_3.mp4"
+      ],
+      "alt": "TERMINUS story: The satellite is aligned. / On one man",
+      "caption": "",
+      "buffer_id": null,
+      "status": "todo",
+      "media_type": "video",
+      "register": null,
+      "loop": 4,
+      "note": "31/12 : boucle prolongée selon le runbook (après stories_v3/day_05/story_2 revient stories_v3/day_05/story_3, début de la liste). Programmation impossible ce jour (canal Buffer déconnecté, upload_asset refusé)."
     }
   ]
 }
